@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<!--
+
+    Author: shhuang
+    Date: Dec 5, 2025
+    Purpose: Store Locations page showing flagship, downtown, and riverside bakery locations with addresses, hours, and images.
+    Dependencies: bootstrap.css, custom.css, Google Fonts, js/bootstrap.bundle.js
+
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Find all Le Fournil Rural Bakery store locations including flagship, downtown, and riverside shops with opening hours and directions.">
+    <meta name="keywords" content="Bakery Locations, PEI, Flagship Store, Downtown, Riverside, Le Fournil Rural">
+    <meta name="author" content="shhuang">
+    <meta name="rating" content="General">
+
+    <title>Le Fournil Rural - Store Locations</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/custom.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Limelight&family=Pinyon+Script&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-md navbar-dark fixed-top custom-navbar">
+    <div class="container">
+        <a class="navbar-brand pinyon-script-regular" href="#">Le Fournil Rural</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item mx-2"><a class="nav-link dancing-script" href="index.html">Index</a></li>
+                <li class="nav-item mx-2"><a class="nav-link dancing-script" href="aboutUs.html">About Us</a></li>
+                <li class="nav-item mx-2"><a class="nav-link dancing-script" href="menu.html">Menu</a></li>
+                <li class="nav-item mx-2"><a class="nav-link dancing-script" href="storeLocation.html">Store Locations</a></li>
+                <li class="nav-item mx-2"><a class="nav-link dancing-script" href="memberArea.html">Member Area</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <main class="pt-0">
+        <!-- Our Stores -->
+        <section class="aboutUs-2 text-center px-4 px-md-5">
+            <h2>Our Stores</h2>
+            <p>Le Fournil Rural brings the warmth of handcrafted baking to different corners of the city.<br>
+                Each location is designed to reflect our rustic French countryside spirit <br>
+                — cozy, welcoming, and full of freshly baked aromas.</p>
+        </section>
+
+        <!-- Locations -->
+        <section class="aboutUs-3 text-center">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h2>Prince of Wales Flagship Store</h2>
+                    <ul class="valueList list-unstyled">
+                        <li class="nav-link dancing-script">Our newest and largest location, featuring a relaxing<br> dine-in area and our full signature menu.</li>
+                        <li><b>Address:</b> 1234 Prince of Wales Drive, PEI</li>
+                        <li><b>Hours:</b> 8:00 AM – 8:00 PM (Mon–Fri)</li>
+                    </ul>
+                </div>
+
+                <div class="col-md-6 text-end">
+                    <!-- Image source: https://substackcdn.com/image/fetch/$s_!bT4V!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1f8dff0a-a6f2-4d6b-ab47-6f06661b6fe8_2048x1536.jpeg -->
+                    <img src="images/princeOfWalesLocation.png" class="img-fluid rounded" alt="location1">
+                </div>
+            </div>
+        </section>
+
+        <section class="aboutUs-3 text-center">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h2>Downtown Artisan Shop</h2>
+                    <ul class="valueList list-unstyled">
+                        <li class="nav-link dancing-script">A charming stop for busy workers and students. <br>Perfect for a quick coffee and pastry.</li>
+                        <li><b>Address:</b> 78 Wellington Street, PEI</li>
+                        <li><b>Hours:</b> 7:00 AM – 6:00 PM (Mon–Fri)</li>
+                    </ul>
+                </div>
+
+                <div class="col-md-6 text-end">
+                    <!-- Image source: https://cdn.thespaces.com/wp-content/uploads/2021/07/Emmanuelle-Simon_LIBERTE_HERO.jpeg -->
+                    <img src="images/downtownArtisanLocation.png" class="img-fluid rounded" alt="location1">
+                </div>
+            </div>
+        </section>
+
+        <section class="aboutUs-3 text-center">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h2>Riverside Community Bakery</h2>
+                    <p></p>
+                    <ul class="valueList list-unstyled">
+                        <li class="nav-link dancing-script">Located by the riverwalk, this shop focuses on<br> slow living and family-friendly vibes.</li>
+                        <li><b>Address:</b> 52 Riverside Road, PEI</li>
+                        <li><b>Hours:</b> 8:30 AM – 7:00 PM (Daily)</li>
+                    </ul>
+                </div>
+
+                <div class="col-md-6 text-end">
+                    <!-- Image source: https://substackcdn.com/image/fetch/$s_!Wr_g!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F40bc233a-f094-4e36-827d-cf29749879ba_2048x1536.jpeg -->
+                    <img src="images/riversideCommunityLocation.png" class="img-fluid rounded" alt="location1">
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        <p>Copyright © 2023 Le Fournil Rural All Rights Reserved.</p>
+    </footer>
+<!--</div>-->
+
+<!-- Bootstrap JS Bundle -->
+<script src="js/bootstrap.bundle.js"></script>
+
+</body>
+</html>

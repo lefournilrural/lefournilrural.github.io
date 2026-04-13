@@ -1,0 +1,565 @@
+/*
+    Author: shhuang
+    Date: Dec 5, 2025
+    Purpose: Global stylesheet for Le Fournil Rural Bakery website, including layout, typography, color scheme, and responsive design.
+    Dependencies: bootstrap.css, Google Fonts
+*/
+
+/* reset spacing */
+*{
+    padding: 0;
+    margin: 0;
+}
+
+/* Ten pars of Bootstrap Customization */
+/* 1. Custom outline-light hover (soft translucent white) */
+.btn-outline-light:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+/* 2. transparent dark navbar bg */
+nav.navbar.custom-navbar {
+    background-color: rgba(35,28,26,0.8) !important;
+}
+
+/* 3. bigger brand text */
+.navbar-brand.pinyon-script-regular {
+    font-size: 2rem; /* or 36px */
+    font-weight: 400;
+}
+
+/* 4. nav links */
+.nav-link {
+    font-size: 1.4rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+/* 5. Custom table row hover color */
+.table-hover tbody tr:hover {
+    background-color: #fff4d6;
+}
+
+/* 6. Custom table header background */
+.table thead.table-light {
+    background-color: #c49b63;
+    color: white;
+}
+
+/* 7. Custom image rounded corners and shadow */
+.img-fluid.rounded {
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* 8. Custom grid section background */
+.menu-4-left {
+    background-color: #A3825AFF;
+    color: white;
+}
+.menu-4-right {
+    background-color: lightslategray;
+    color: white;
+}
+
+/* 9. Custom footer background and text */
+footer {
+    background-color: #2D2D2D;
+    color: #F5F5F5;
+    font-size: 14px;
+    padding: 20px 0 !important;
+}
+
+/* 10. Customize form control focus border color */
+.form-control:focus {
+    border-color: #E6D29FFF !important;
+    border-width: 2px !important;
+    box-shadow: none !important;
+}
+
+/*///////////////////////////////////////////////*/
+
+/* logo/title area */
+h1{
+    color: white;
+    left: 120px;
+    top:0;
+    line-height: 80px;
+    background-repeat: no-repeat;
+    background-position: center;
+    width:420px;
+}
+
+/* google font classes */
+.dancing-script {
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.pinyon-script-regular {
+    font-family: "Pinyon Script", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* header link style */
+header a{
+    color: white;
+    text-decoration: none;
+}
+
+header a:hover{
+    text-decoration: underline;
+}
+
+/* homepage banner */
+#intro {
+    background-color: antiquewhite;
+    color: white;
+    height:100vh;
+    /*Image below source: https://onedrive.live.com/?authkey=%21AA3adkzdC0KLJ08&id=FC6DF6377697CE85%21140843&cid=FC6DF6377697CE85&parId=root&parQt=sharedby&o=OneUp*/
+    background-image: url("../images/banner.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+
+    padding-top: 80px;
+    box-sizing: border-box;
+}
+
+#intro h1 {
+    width: 100%;
+    text-align: center !important;
+}
+
+#intro h2{
+    font-size: 60px;
+    margin-top: 60px;
+}
+#intro p{
+    color: #FEF7E6;
+    font-size:25px;
+    margin:25px 0;
+}
+#intro a{
+    color: white;
+    text-decoration: none;
+    border: 1px solid #ACACAC;
+    padding:10px 20px;
+    border-radius: 5px;
+}
+
+/* short slogan bar */
+.slogan{
+    background-color: #485652;
+    color: white;
+    height:250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    line-height: 1.8em;
+}
+
+/* footer line */
+footer{
+    background-color: #000000;
+    color:#B7B7B7;
+    height:60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    padding-top: 36px !important;
+}
+
+/* shop section */
+.shop{
+    display: flex;
+}
+.shop img{
+    width:50%;
+}
+.info{
+    width:50%;
+    background-color: cornsilk;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.info h2{
+    font-size: 35px;
+    line-height: 1.5em;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.info p{
+    text-align: center;
+    line-height: 2em;
+}
+
+/* product list */
+.product{
+    display: flex;
+    background-color: #EDE9DB;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 180px 80px;
+}
+.product div{
+    width:300px;
+    text-align: center;
+}
+.product img{
+    border-radius: 10px;
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+}
+.product h3{
+    font-size: 20px;
+    margin: 20px 0;
+}
+.product p{
+    font-size: 14px;
+    line-height: 1.6em;
+}
+
+/* subscribe box */
+.newsletter{
+    background-color: #485652;
+    color: white;
+    padding: 60px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.newsletter p{
+    margin-bottom: 20px;
+}
+
+/* Custom background, text color, border, padding, border-radius for input & button */
+.newsletter input, .newsletter button {
+    background-color: transparent;
+    color: white;
+    border: 1px solid #949D9A;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* Custom input width and margin */
+.newsletter input{
+    width: 200px;
+    margin-right: 15px;
+    color: white;
+}
+
+/* Custom button width and cursor */
+.newsletter button{
+    width: 80px;
+    cursor: pointer;
+}
+
+/* Custom placeholder color (soft translucent white) */
+.newsletter input::placeholder{
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* Custom focus outline and border color */
+.newsletter input:focus{
+    outline: none;
+    border-color: #E0E9A3;
+    background-color: rgba(255, 255, 255, 0.4);
+}
+
+/* mobile menu icon (off by default) */
+.menu{
+    display: none;
+}
+
+/* top nav inside content */
+.navMenu {
+    list-style-type: none;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.navMenu li {
+    display: inline-block;
+    margin: 0 20px;
+    padding: 6px 8px;
+}
+.navMenu a {
+    text-decoration: none;
+    color: #5a4633;
+    font-family: "Microsoft JhengHei", sans-serif;
+}
+.navMenu a:hover {
+    color: #c49b63;
+}
+
+/* highlight list */
+.valueList {
+    margin: 12px 0;
+    padding-left: 22px;
+    line-height:1.6;
+    background-color:#fff4d6;
+    border-left:4px solid #c49b63;
+}
+
+/* table basic style */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+th {
+    background-color: #f3d9b1;
+    color: #333;
+}
+
+/* list spacing */
+ol, ul {
+    margin: 15px;
+    padding-left: 25px;
+}
+ol li, ul li {
+    margin-bottom: 8px;
+}
+.highlight {
+    background-color: #fff4d6;
+    color: #5a4633;
+    padding: 5px;
+}
+
+/* special text */
+#specialOffer {
+    color: #a84b23;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* about sections */
+.aboutUs-2 {
+    /* height: 60vh; */
+    background-color: #485652;
+    color: white;
+    min-height: 250px;
+    padding-top: 190px;
+    padding-bottom: 90px;
+    margin-top: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    line-height: 2.4em;
+}
+
+.aboutUs-3 {
+    background-color: cornsilk;
+    color: #333333;
+    min-height: 250px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    margin-top: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    font-size: 20px;
+    line-height: 2.4em;
+}
+
+.aboutUs-3 p,
+.aboutUs-3 ol,
+.aboutUs-3 ul,
+.aboutUs-3 li {
+    text-align: left;
+}
+
+.aboutUs-4 {
+    /* height: 60vh; */
+    background-color: #EDE9DB;
+    color: #2D4151FF;
+    min-height: 250px;
+    padding-top: 90px;
+    padding-bottom: 80px;
+    margin-top: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    line-height: 2.4em;
+
+}
+
+.menu-2 {
+    background-color: #485652;
+    color: white;
+    height:250px;
+    padding-top: 300px; /* Let the content avoid the fixed header and not be blocked */
+    padding-bottom: 180px;
+    margin-top: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    line-height: 2.4em;
+}
+.menu-2 img {
+    width: 80px;
+    height: 80px;
+    border-radius: 4px;
+}
+.menu-3 {
+    background-color: cornsilk;
+    color: #333333;
+    height:250px;
+    padding-bottom: 40px;
+    margin-top: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    line-height: 1.8em;
+}
+
+
+.menu-4 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+    margin: 0;
+    border: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.menu-4-left,
+.menu-4-right {
+    font-size: 20px;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-evenly;
+}
+.menu-4-left {
+    color: white;
+    background-color: #A3825AFF;
+
+}
+.menu-4-right {
+    color: white;
+    background-color: lightslategray;
+}
+
+.menu-4-left h2,
+.menu-4-right h2,
+.menu-4-left ol,
+.menu-4-right dl {
+    margin: 0;
+    border: 0;
+    padding: 0;
+}
+
+.menu-4-left h2,
+.menu-4-right h2 {
+    margin-bottom: 15px;
+    font-size: 1.4em;
+}
+
+.menu-4-left ol {
+    margin-left: 20px;
+    line-height: 1.8;
+}
+
+.menu-4-right dl {
+    line-height: 1.8;
+}
+
+.menu-4-right dt {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.menu-4-right dd {
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+.tag {
+    font-size: 0.9em;
+    padding: 3px 6px;
+    background-color:#fff4d6;
+    border-radius:4px;
+}
+.price {
+    font-weight:bold;
+    color: #a84b23;
+}
+
+ /*Responsive Design Grammar*/
+@media screen and (max-width: 768px){
+    header ul {
+        display: none;
+    }
+    header h1{
+        line-height: 50px;
+    }
+    .news h2{
+        font-size: 40px;
+    }
+    .menu {
+        display: block;
+        background-color: transparent;
+        color: white;
+        font-size: 35px;
+        position: absolute;
+        top: 15px;
+        left: 20px;
+        border: none;
+        cursor: pointer;
+    }
+    .shop {
+        flex-direction: column;
+    }
+    .shop img {
+        width:100%;
+    }
+    .info {
+        width:100%;
+        padding: 40px 0;
+    }
+    .info h2 {
+        font-size: 30px;
+    }
+    .product {
+        flex-direction: column;
+        padding: 60px 0;
+    }
+    .product div {
+        margin-bottom: 30px;
+    }
+}

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<!--
+
+    Author: shhuang
+    Date: Dec 5, 2025
+    Purpose: Menu page displaying signature products, prices, recommended flavors, and storage instructions.
+    Dependencies: bootstrap.css, custom.css, Google Fonts, js/bootstrap.bundle.js
+
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Le Fournil Rural Bakery's menu featuring freshly baked breads, pastries, and drinks.">
+    <meta name="keywords" content="Bakery Menu, Breads, Pastries, Drinks, Le Fournil Rural, PEI Bakery">
+    <meta name="author" content="shhuang">
+    <meta name="rating" content="General">
+
+
+    <title>Le Fournil Rural - Menu</title>
+
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/custom.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Limelight&family=Pinyon+Script&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<!-- Navbar -->
+<nav class="navbar navbar-expand-md navbar-dark fixed-top custom-navbar">
+    <div class="container">
+        <a class="navbar-brand pinyon-script-regular" href="#">Le Fournil Rural</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item mx-2"><a class="nav-link dancing-script" href="index.html">Index</a></li>
+                <li class="nav-item mx-2"><a class="nav-link dancing-script" href="aboutUs.html">About Us</a></li>
+                <li class="nav-item mx-2"><a class="nav-link dancing-script" href="menu.html">Menu</a></li>
+                <li class="nav-item mx-2"><a class="nav-link dancing-script" href="storeLocation.html">Store Locations</a></li>
+                <li class="nav-item mx-2"><a class="nav-link dancing-script" href="memberArea.html">Member Area</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Main Content -->
+<main class="p-0">
+
+    <!-- Signature Product List -->
+    <section class="menu-2 text-center px-4 px-md-5">
+        <h2 class="mb-3">Signature Product List</h2>
+        <p>Our signature items are handcrafted daily using locally-sourced ingredients.</p>
+        <p>Prices reflect our premium ingredients and careful preparation.</p>
+    </section>
+
+    <!-- Product Table -->
+    <section class="p-0">
+        <div class="table-responsive">
+            <table class="table table-bordered table-hover text-center align-middle m-0">
+                <thead class="table-light">
+                <tr>
+                    <th>Product Name</th>
+                    <th>Description</th>
+                    <th>Price</th>
+                    <th>Image</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>Paris-style French Toast</td>
+                    <td>Golden, crispy, and rich in aroma</td>
+                    <td>$12.59</td>
+                    <td><img src="images/bread1_80.png" width="80" alt=""></td>
+                </tr>
+                <tr>
+                    <td>Royal Butter Croissant</td>
+                    <td>Flaky layers with a light, crisp texture</td>
+                    <td>$15.59</td>
+                    <td><img src="images/bread2_80.png" width="80" alt=""></td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Recommendations + How to Store Bread -->
+    <section class="row g-0">
+        <div class="col-12 col-md-6 menu-4-left p-5 text-start">
+            <h2>Popular Flavor Recommendations</h2>
+            <ol>
+                <li>Honey Milk Toast</li>
+                <li>Garlic Cheese Soft Baguette</li>
+                <li>Whole Wheat Cranberry Bagel</li>
+            </ol>
+        </div>
+        <div class="col-12 col-md-6 menu-4-right p-5 text-start">
+            <h2>How to Store Bread</h2>
+            <dl>
+                <dt>Room Temperature Storage</dt>
+                <dd>Best consumed within 1–2 days; avoid humidity.</dd>
+                <dt>Freezer Storage</dt>
+                <dd>Extends freshness; reheat before serving.</dd>
+            </dl>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="row g-0 text-center product">
+        <div class="col-12 col-md-4 p-4">
+            <img src="images/bread1_220.png" class="img-fluid rounded mb-2" alt="">
+            <h3>Garlic Cheese Soft Baguette<br><span class="tag">Chef's pick</span></h3>
+            <p><span class="price">$14.59</span></p>
+        </div>
+        <div class="col-12 col-md-4 p-4">
+            <img src="images/bread2_220.png" class="img-fluid rounded mb-2" alt="">
+            <h3>Croissant with Sweet Cream<br><span class="tag">Chef's pick</span></h3>
+            <p><span class="price">$15.59</span></p>
+        </div>
+        <div class="col-12 col-md-4 p-4">
+            <img src="images/bread3_220.png" class="img-fluid rounded mb-2" alt="">
+            <h3>Whole Wheat Cranberry Loaf<br><span class="tag">Chef's pick</span></h3>
+            <p><span class="price">$21.59</span></p>
+        </div>
+    </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-dark text-light text-center m-0">
+    <p>Copyright © 2023 Le Fournil Rural All Rights Reserved.</p>
+</footer>
+
+<script src="js/bootstrap.bundle.js"></script>
+
+</body>
+
+
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<!--
+
+    Author: shhuang
+    Date: Dec 5, 2025
+    Purpose: Homepage for Le Fournil Rural Bakery showcasing signature products, events, and newsletter subscription.
+    Dependencies: bootstrap.css, custom.css, Google Fonts, js/bootstrap.bundle.js
+
+-->
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Le Fournil Rural Bakery - Enjoy artisanal French breads, pastries, and more at our flagship and local shops.">
+    <meta name="keywords" content="Bakery, French bread, Pastries, Le Fournil Rural, Artisanal Bakery, PEI">
+    <meta name="author" content="shhuang">
+    <meta name="rating" content="General">
+
+
+    <title>Le Fournil Rural - Index</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/custom.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Limelight&family=Pinyon+Script&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-md navbar-dark fixed-top custom-navbar">
+    <div class="container">
+        <a class="navbar-brand pinyon-script-regular" href="#">Le Fournil Rural</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item mx-2"><a class="nav-link dancing-script" href="index.html">Index</a></li>
+                <li class="nav-item mx-2"><a class="nav-link dancing-script" href="aboutUs.html">About Us</a></li>
+                <li class="nav-item mx-2"><a class="nav-link dancing-script" href="menu.html">Menu</a></li>
+                <li class="nav-item mx-2"><a class="nav-link dancing-script" href="storeLocation.html">Store Locations</a></li>
+                <li class="nav-item mx-2"><a class="nav-link dancing-script" href="memberArea.html">Member Area</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+
+<!-- Hero Section -->
+<header id="intro" class="d-flex flex-column justify-content-center align-items-center text-center">
+    <div class="container-fluid px-3">
+        <h1 class="limelight">Freshly baked healthy grain bread!</h1>
+        <p class="dancing-script"><strong>The whisper of flax and the breeze of sunflower — every bite tells a story of nature.</strong></p>
+        <a href="#" class="btn btn-outline-light mt-3">Learn More</a>
+    </div>
+</header>
+
+<!-- Slogan Section -->
+<section class="slogan text-center text-white px-4 px-md-5">
+    <blockquote>"Carefully selected natural ingredients, crafted with artisan baking skills, <br>Let happiness spread through the aroma of every bite of bread."</blockquote>
+</section>
+
+<!-- Shop Section -->
+<section class="shop d-flex">
+    <!-- Image source: https://onedrive.live.com/?authkey=%21AA3adkzdC0KLJ08&id=FC6DF6377697CE85%21140843&cid=FC6DF6377697CE85&parId=root&parQt=sharedby&o=OneUp -->
+    <img src="images/shop.png" alt="Le-Fournil-Rural-PW" class="img-fluid">
+    <div class="info d-flex flex-column justify-content-center align-items-center px-4 px-md-5">
+        <h2>Grand opening of our Prince of Wales flagship store on November 1st!</h2>
+        <p>From now on, make a purchase in-store and add us on Discord to receive a complimentary delicate snack — come and enjoy the taste with us!</p>
+    </div>
+</section>
+
+<!-- Product Section -->
+<section class="product d-flex justify-content-between align-items-center">
+    <div>
+        <!-- Image source: https://onedrive.live.com/?authkey=%21AA3adkzdC0KLJ08&id=FC6DF6377697CE85%21140843&cid=FC6DF6377697CE85&parId=root&parQt=sharedby&o=OneUp -->
+        <img src="images/bread1_220.png" alt="Paris-style-French-Toast" class="img-fluid rounded">
+        <h3>Paris-style French Toast<br><span class="tag">Chef's pick</span></h3>
+        <p>Golden and crispy on the outside, soft and fluffy on the inside.</p>
+    </div>
+    <div>
+        <!-- Image source: https://onedrive.live.com/?authkey=%21AA3adkzdC0KLJ08&id=FC6DF6377697CE85%21140843&cid=FC6DF6377697CE85&parId=root&parQt=sharedby&o=OneUp -->
+        <img src="images/bread2_220.png" alt="Royal-Butter-Croissant" class="img-fluid rounded">
+        <h3>Royal Butter Croissant<br><span class="tag">Chef's pick</span></h3>
+        <p>A crisp texture paired with rich butter. Savor the simple yet pure delight.</p>
+    </div>
+    <div>
+        <!-- Image source: https://onedrive.live.com/?authkey=%21AA3adkzdC0KLJ08&id=FC6DF6377697CE85%21140843&cid=FC6DF6377697CE85&parId=root&parQt=sharedby&o=OneUp -->
+        <img src="images/bread3_220.png" alt="Nutritious-Whole-Wheat-Toast" class="img-fluid rounded">
+        <h3>Nutritious Whole Wheat Toast<br><span class="tag">Chef's pick</span></h3>
+        <p>Made entirely from whole wheat, offering a soft yet firm texture.</p>
+    </div>
+</section>
+
+<!-- Newsletter Section -->
+<section class="newsletter text-center text-white px-4 px-md-5">
+    <p>Subscribe to the Le Fournil Rural newsletter to receive exclusive offers from time to time!</p>
+    <form class="d-flex justify-content-center">
+        <input type="email" aria-label="Email Address" placeholder="Please enter your email." required class="form-control me-2">
+        <button type="submit" class="btn btn-outline-light">Send</button>
+    </form>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-center text-light">
+    <p>Copyright © 2023 Le Fournil Rural All Rights Reserved.</p>
+</footer>
+
+<script src="js/bootstrap.bundle.js"></script>
+
+</body>
+</html>
+
